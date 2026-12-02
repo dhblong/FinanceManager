@@ -1,0 +1,17 @@
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Application.deps.json
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Application.dll
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Application.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Domain.dll
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Shared.dll
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Domain.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Application\bin\Debug\net11.0\FinanceManager.Shared.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.csproj.AssemblyReference.cache
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.AssemblyInfoInputs.cache
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.AssemblyInfo.cs
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.csproj.CoreCompileInputs.cache
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceM.DF181F8E.Up2Date
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.dll
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\refint\FinanceManager.Application.dll
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\FinanceManager.Application.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Application\obj\Debug\net11.0\ref\FinanceManager.Application.dll

@@ -1,0 +1,12 @@
+D:\Projects\FinanceManager\src\FinanceManager.Domain\bin\Debug\net11.0\FinanceManager.Domain.deps.json
+D:\Projects\FinanceManager\src\FinanceManager.Domain\bin\Debug\net11.0\FinanceManager.Domain.dll
+D:\Projects\FinanceManager\src\FinanceManager.Domain\bin\Debug\net11.0\FinanceManager.Domain.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.AssemblyInfoInputs.cache
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.AssemblyInfo.cs
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.dll
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\refint\FinanceManager.Domain.dll
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceManager.Domain.pdb
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\ref\FinanceManager.Domain.dll
+D:\Projects\FinanceManager\src\FinanceManager.Domain\obj\Debug\net11.0\FinanceM.50ACD435.Up2Date

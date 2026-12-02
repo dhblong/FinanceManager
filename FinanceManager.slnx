@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FinanceManager.App/FinanceManager.App.csproj" />
+    <Project Path="src/FinanceManager.Presentation/FinanceManager.Presentation.csproj" />
+    <Project Path="src/FinanceManager.Controllers/FinanceManager.Controllers.csproj" />
+    <Project Path="src/FinanceManager.Application/FinanceManager.Application.csproj" />
+    <Project Path="src/FinanceManager.Domain/FinanceManager.Domain.csproj" />
+    <Project Path="src/FinanceManager.Persistence/FinanceManager.Persistence.csproj" />
+    <Project Path="src/FinanceManager.Infrastructure/FinanceManager.Infrastructure.csproj" />
+    <Project Path="src/FinanceManager.Reporting/FinanceManager.Reporting.csproj" />
+    <Project Path="src/FinanceManager.Shared/FinanceManager.Shared.csproj" />
+    <Project Path="src/FinanceManager.Update/FinanceManager.Update.csproj" />
+  </Folder>
+</Solution>
